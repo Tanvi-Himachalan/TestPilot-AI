@@ -1,1 +1,1 @@
-export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { colors: { navy: '#0a1628', panel: '#11233d', line: '#223a5e', accent: '#3b9eff' } } }, plugins: [] }
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { colors: { navy: '#f4f5f7', panel: '#ffffff', line: '#e1e4e8', accent: '#c8000f', side: '#14171c' } } }, plugins: [] }

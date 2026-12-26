@@ -1,5 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-body { @apply bg-navy text-slate-200; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+body { @apply bg-navy text-slate-800; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
 :focus-visible { @apply outline outline-2 outline-accent; }
+textarea, input[type='checkbox'] { accent-color: #c8000f; }
+input[type='file']::file-selector-button { @apply mr-3 cursor-pointer rounded-md border border-line bg-white px-3 py-2 font-medium; }

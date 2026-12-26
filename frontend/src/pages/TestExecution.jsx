@@ -31,7 +31,7 @@ export default function TestExecution() {
             {history.data.history.map((h) => (
               <li key={h.id} className="flex flex-wrap items-center gap-3">
                 <StatusBadge status={h.status} /><span>{titles[h.test_case_id] || `Test ${h.test_case_id}`}</span>
-                <span className="text-slate-400">{h.executed_at}</span>
+                <span className="text-slate-500">{h.executed_at}</span>
               </li>
             ))}
           </ul>

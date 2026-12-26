@@ -19,12 +19,13 @@ export function useRequest(fn, immediate = false) {
 }
 
 export const Panel = ({ title, children }) => (
-  <section className="bg-panel border border-line rounded p-4 min-w-0">
-    <h2 className="mb-3 font-semibold">{title}</h2>{children}
+  <section className="min-w-0 rounded-xl border border-line bg-white shadow-sm">
+    <h2 className="border-b border-line px-5 py-3 font-semibold">{title}</h2>
+    <div className="p-5">{children}</div>
   </section>
 )
 export const Button = (props) => (
-  <button {...props} className="rounded bg-accent px-4 py-2 text-sm font-medium text-navy disabled:opacity-40" />
+  <button {...props} className="rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-white shadow-sm hover:brightness-110 disabled:opacity-40" />
 )
-export const Notice = ({ error }) => error ? <p role="alert" className="text-sm text-amber-300">{error}</p> : null
-export const Empty = ({ children }) => <p className="text-sm text-slate-400">{children}</p>
+export const Notice = ({ error }) => error ? <p role="alert" className="mt-3 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-800">{error}</p> : null
+export const Empty = ({ children }) => <p className="rounded-lg border border-dashed border-line bg-navy py-8 text-center text-sm text-slate-500">{children}</p>
