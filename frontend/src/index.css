@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-navy text-slate-200; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+:focus-visible { @apply outline outline-2 outline-accent; }

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+frontend/.env
+data/*.csv
+data/*.db
+backend/models/*.joblib
+reports/*
+!reports/.gitkeep
