@@ -1,0 +1,1661 @@
+{
+  "anomalies": 65,
+  "failed": 3,
+  "failures": [
+    {
+      "actual": "RUN",
+      "created_at": "2026-12-26 09:38:59",
+      "expected": "STOP",
+      "id": 22,
+      "input": {
+        "signal": "temperature",
+        "value": 81
+      },
+      "requirement": "The motor must stop when temperature exceeds 80 °C.",
+      "status": "FAIL",
+      "title": "Slightly above limit",
+      "type": "negative"
+    },
+    {
+      "actual": "RUN",
+      "created_at": "2026-12-26 09:38:59",
+      "expected": "STOP",
+      "id": 19,
+      "input": {
+        "signal": "temperature",
+        "value": 80.1
+      },
+      "requirement": "The motor must stop when temperature exceeds 80 °C.",
+      "status": "FAIL",
+      "title": "Just above limit",
+      "type": "boundary"
+    },
+    {
+      "actual": "RUN",
+      "created_at": "2026-12-26 08:59:30",
+      "expected": "STOP",
+      "id": 10,
+      "input": {
+        "signal": "temperature",
+        "value": 81
+      },
+      "requirement": "The motor must stop when temperature exceeds 80 °C",
+      "status": "FAIL",
+      "title": "Temperature just above limit",
+      "type": "boundary"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-26",
+      "failed": 5,
+      "passed": 36,
+      "skipped": 0
+    }
+  ],
+  "passed": 33,
+  "readings": [
+    {
+      "air_temp": 298.2,
+      "id": 2,
+      "is_anomaly": false,
+      "rpm": 1408,
+      "score": 0.4703,
+      "torque": 46.3
+    },
+    {
+      "air_temp": 298.2,
+      "id": 5,
+      "is_anomaly": false,
+      "rpm": 1408,
+      "score": 0.4685,
+      "torque": 40
+    },
+    {
+      "air_temp": 298.1,
+      "id": 6,
+      "is_anomaly": false,
+      "rpm": 1425,
+      "score": 0.4595,
+      "torque": 41.9
+    },
+    {
+      "air_temp": 298.5,
+      "id": 10,
+      "is_anomaly": false,
+      "rpm": 1741,
+      "score": 0.484,
+      "torque": 28
+    },
+    {
+      "air_temp": 298.6,
+      "id": 12,
+      "is_anomaly": false,
+      "rpm": 1423,
+      "score": 0.4338,
+      "torque": 44.3
+    },
+    {
+      "air_temp": 298.6,
+      "id": 14,
+      "is_anomaly": false,
+      "rpm": 1742,
+      "score": 0.4706,
+      "torque": 30
+    },
+    {
+      "air_temp": 298.9,
+      "id": 21,
+      "is_anomaly": false,
+      "rpm": 1375,
+      "score": 0.4276,
+      "torque": 42.7
+    },
+    {
+      "air_temp": 298.8,
+      "id": 22,
+      "is_anomaly": false,
+      "rpm": 1450,
+      "score": 0.4165,
+      "torque": 44.8
+    },
+    {
+      "air_temp": 299.1,
+      "id": 28,
+      "is_anomaly": false,
+      "rpm": 1811,
+      "score": 0.4815,
+      "torque": 24.6
+    },
+    {
+      "air_temp": 298.8,
+      "id": 36,
+      "is_anomaly": false,
+      "rpm": 1452,
+      "score": 0.4194,
+      "torque": 48.6
+    },
+    {
+      "air_temp": 298.9,
+      "id": 39,
+      "is_anomaly": false,
+      "rpm": 1379,
+      "score": 0.4349,
+      "torque": 50.7
+    },
+    {
+      "air_temp": 298.8,
+      "id": 43,
+      "is_anomaly": false,
+      "rpm": 1368,
+      "score": 0.4306,
+      "torque": 49.1
+    },
+    {
+      "air_temp": 298.8,
+      "id": 56,
+      "is_anomaly": false,
+      "rpm": 1512,
+      "score": 0.4112,
+      "torque": 40.7
+    },
+    {
+      "air_temp": 298.8,
+      "id": 57,
+      "is_anomaly": false,
+      "rpm": 1477,
+      "score": 0.4134,
+      "torque": 42.4
+    },
+    {
+      "air_temp": 298.8,
+      "id": 62,
+      "is_anomaly": false,
+      "rpm": 1592,
+      "score": 0.4219,
+      "torque": 38.2
+    },
+    {
+      "air_temp": 299,
+      "id": 66,
+      "is_anomaly": false,
+      "rpm": 1394,
+      "score": 0.4312,
+      "torque": 45.1
+    },
+    {
+      "air_temp": 298.8,
+      "id": 77,
+      "is_anomaly": false,
+      "rpm": 1461,
+      "score": 0.4535,
+      "torque": 47.9
+    },
+    {
+      "air_temp": 298.8,
+      "id": 81,
+      "is_anomaly": false,
+      "rpm": 1445,
+      "score": 0.4739,
+      "torque": 49.9
+    },
+    {
+      "air_temp": 298.9,
+      "id": 93,
+      "is_anomaly": false,
+      "rpm": 1727,
+      "score": 0.4849,
+      "torque": 27.1
+    },
+    {
+      "air_temp": 298.9,
+      "id": 98,
+      "is_anomaly": false,
+      "rpm": 1750,
+      "score": 0.4734,
+      "torque": 29.9
+    },
+    {
+      "air_temp": 298.8,
+      "id": 102,
+      "is_anomaly": false,
+      "rpm": 1991,
+      "score": 0.5408,
+      "torque": 20.7
+    },
+    {
+      "air_temp": 298.9,
+      "id": 109,
+      "is_anomaly": false,
+      "rpm": 1621,
+      "score": 0.4354,
+      "torque": 32.7
+    },
+    {
+      "air_temp": 298.7,
+      "id": 120,
+      "is_anomaly": false,
+      "rpm": 1467,
+      "score": 0.4115,
+      "torque": 40.7
+    },
+    {
+      "air_temp": 298.9,
+      "id": 121,
+      "is_anomaly": false,
+      "rpm": 1433,
+      "score": 0.4171,
+      "torque": 44.7
+    },
+    {
+      "air_temp": 299,
+      "id": 129,
+      "is_anomaly": false,
+      "rpm": 1587,
+      "score": 0.4291,
+      "torque": 38.6
+    },
+    {
+      "air_temp": 298.9,
+      "id": 130,
+      "is_anomaly": false,
+      "rpm": 1559,
+      "score": 0.4252,
+      "torque": 34.3
+    },
+    {
+      "air_temp": 298.8,
+      "id": 132,
+      "is_anomaly": false,
+      "rpm": 1737,
+      "score": 0.467,
+      "torque": 27.7
+    },
+    {
+      "air_temp": 298.7,
+      "id": 133,
+      "is_anomaly": false,
+      "rpm": 1441,
+      "score": 0.4126,
+      "torque": 43.2
+    },
+    {
+      "air_temp": 298.7,
+      "id": 134,
+      "is_anomaly": false,
+      "rpm": 1430,
+      "score": 0.4273,
+      "torque": 49.6
+    },
+    {
+      "air_temp": 298.7,
+      "id": 137,
+      "is_anomaly": false,
+      "rpm": 1420,
+      "score": 0.4166,
+      "torque": 45.7
+    },
+    {
+      "air_temp": 298.8,
+      "id": 141,
+      "is_anomaly": false,
+      "rpm": 1511,
+      "score": 0.4248,
+      "torque": 36.1
+    },
+    {
+      "air_temp": 298.6,
+      "id": 144,
+      "is_anomaly": false,
+      "rpm": 1407,
+      "score": 0.4449,
+      "torque": 50.5
+    },
+    {
+      "air_temp": 298.3,
+      "id": 149,
+      "is_anomaly": false,
+      "rpm": 1379,
+      "score": 0.4532,
+      "torque": 48
+    },
+    {
+      "air_temp": 298.4,
+      "id": 157,
+      "is_anomaly": false,
+      "rpm": 1495,
+      "score": 0.4558,
+      "torque": 46
+    },
+    {
+      "air_temp": 298.4,
+      "id": 158,
+      "is_anomaly": false,
+      "rpm": 1478,
+      "score": 0.4511,
+      "torque": 43.5
+    },
+    {
+      "air_temp": 298.4,
+      "id": 164,
+      "is_anomaly": false,
+      "rpm": 1468,
+      "score": 0.4732,
+      "torque": 43.8
+    },
+    {
+      "air_temp": 298.4,
+      "id": 167,
+      "is_anomaly": false,
+      "rpm": 1612,
+      "score": 0.476,
+      "torque": 32.6
+    },
+    {
+      "air_temp": 298.3,
+      "id": 197,
+      "is_anomaly": false,
+      "rpm": 1432,
+      "score": 0.4234,
+      "torque": 49.5
+    },
+    {
+      "air_temp": 298.4,
+      "id": 198,
+      "is_anomaly": false,
+      "rpm": 1527,
+      "score": 0.4113,
+      "torque": 40.9
+    },
+    {
+      "air_temp": 298.4,
+      "id": 205,
+      "is_anomaly": false,
+      "rpm": 1741,
+      "score": 0.4551,
+      "torque": 32.8
+    },
+    {
+      "air_temp": 298.4,
+      "id": 211,
+      "is_anomaly": false,
+      "rpm": 1523,
+      "score": 0.4168,
+      "torque": 36.1
+    },
+    {
+      "air_temp": 298.3,
+      "id": 215,
+      "is_anomaly": false,
+      "rpm": 1589,
+      "score": 0.4193,
+      "torque": 37.1
+    },
+    {
+      "air_temp": 298.3,
+      "id": 216,
+      "is_anomaly": false,
+      "rpm": 1548,
+      "score": 0.4172,
+      "torque": 40.3
+    },
+    {
+      "air_temp": 298.4,
+      "id": 222,
+      "is_anomaly": false,
+      "rpm": 1827,
+      "score": 0.5056,
+      "torque": 24.3
+    },
+    {
+      "air_temp": 298.2,
+      "id": 233,
+      "is_anomaly": false,
+      "rpm": 1424,
+      "score": 0.4405,
+      "torque": 47.6
+    },
+    {
+      "air_temp": 298.2,
+      "id": 234,
+      "is_anomaly": false,
+      "rpm": 1512,
+      "score": 0.4332,
+      "torque": 34.9
+    },
+    {
+      "air_temp": 298,
+      "id": 241,
+      "is_anomaly": false,
+      "rpm": 1339,
+      "score": 0.4964,
+      "torque": 51.6
+    },
+    {
+      "air_temp": 298,
+      "id": 243,
+      "is_anomaly": false,
+      "rpm": 1348,
+      "score": 0.516,
+      "torque": 58.8
+    },
+    {
+      "air_temp": 298,
+      "id": 245,
+      "is_anomaly": false,
+      "rpm": 1395,
+      "score": 0.4727,
+      "torque": 49.1
+    },
+    {
+      "air_temp": 298,
+      "id": 249,
+      "is_anomaly": false,
+      "rpm": 1362,
+      "score": 0.5335,
+      "torque": 56.8
+    },
+    {
+      "air_temp": 298,
+      "id": 250,
+      "is_anomaly": false,
+      "rpm": 1405,
+      "score": 0.5314,
+      "torque": 56.2
+    },
+    {
+      "air_temp": 298.1,
+      "id": 262,
+      "is_anomaly": false,
+      "rpm": 1654,
+      "score": 0.4659,
+      "torque": 32.1
+    },
+    {
+      "air_temp": 297.9,
+      "id": 268,
+      "is_anomaly": false,
+      "rpm": 1954,
+      "score": 0.559,
+      "torque": 21.1
+    },
+    {
+      "air_temp": 298.1,
+      "id": 273,
+      "is_anomaly": false,
+      "rpm": 1484,
+      "score": 0.434,
+      "torque": 40.4
+    },
+    {
+      "air_temp": 298.1,
+      "id": 275,
+      "is_anomaly": false,
+      "rpm": 1652,
+      "score": 0.4689,
+      "torque": 28.5
+    },
+    {
+      "air_temp": 298.1,
+      "id": 282,
+      "is_anomaly": false,
+      "rpm": 1626,
+      "score": 0.4455,
+      "torque": 36.5
+    },
+    {
+      "air_temp": 298.2,
+      "id": 284,
+      "is_anomaly": false,
+      "rpm": 1469,
+      "score": 0.4258,
+      "torque": 43
+    },
+    {
+      "air_temp": 298.2,
+      "id": 288,
+      "is_anomaly": false,
+      "rpm": 1805,
+      "score": 0.4829,
+      "torque": 31.6
+    },
+    {
+      "air_temp": 298.1,
+      "id": 290,
+      "is_anomaly": false,
+      "rpm": 1436,
+      "score": 0.4201,
+      "torque": 46.7
+    },
+    {
+      "air_temp": 298.1,
+      "id": 294,
+      "is_anomaly": false,
+      "rpm": 1392,
+      "score": 0.4261,
+      "torque": 44.8
+    },
+    {
+      "air_temp": 297.8,
+      "id": 307,
+      "is_anomaly": false,
+      "rpm": 1374,
+      "score": 0.4408,
+      "torque": 47.1
+    },
+    {
+      "air_temp": 298,
+      "id": 314,
+      "is_anomaly": false,
+      "rpm": 1313,
+      "score": 0.4739,
+      "torque": 50.8
+    },
+    {
+      "air_temp": 297.9,
+      "id": 315,
+      "is_anomaly": false,
+      "rpm": 1300,
+      "score": 0.4924,
+      "torque": 53
+    },
+    {
+      "air_temp": 297.8,
+      "id": 319,
+      "is_anomaly": false,
+      "rpm": 1512,
+      "score": 0.4374,
+      "torque": 39.9
+    },
+    {
+      "air_temp": 297.8,
+      "id": 324,
+      "is_anomaly": false,
+      "rpm": 1561,
+      "score": 0.4595,
+      "torque": 46.3
+    },
+    {
+      "air_temp": 297.7,
+      "id": 328,
+      "is_anomaly": false,
+      "rpm": 1373,
+      "score": 0.4985,
+      "torque": 56.7
+    },
+    {
+      "air_temp": 297.6,
+      "id": 331,
+      "is_anomaly": false,
+      "rpm": 1398,
+      "score": 0.482,
+      "torque": 41.9
+    },
+    {
+      "air_temp": 297.4,
+      "id": 343,
+      "is_anomaly": false,
+      "rpm": 1471,
+      "score": 0.4592,
+      "torque": 46.5
+    },
+    {
+      "air_temp": 297.6,
+      "id": 352,
+      "is_anomaly": false,
+      "rpm": 1611,
+      "score": 0.4545,
+      "torque": 31
+    },
+    {
+      "air_temp": 297.6,
+      "id": 355,
+      "is_anomaly": false,
+      "rpm": 1658,
+      "score": 0.4583,
+      "torque": 34.3
+    },
+    {
+      "air_temp": 297.6,
+      "id": 359,
+      "is_anomaly": false,
+      "rpm": 1467,
+      "score": 0.4373,
+      "torque": 36.7
+    },
+    {
+      "air_temp": 297.6,
+      "id": 366,
+      "is_anomaly": false,
+      "rpm": 1353,
+      "score": 0.4907,
+      "torque": 57.5
+    },
+    {
+      "air_temp": 297.4,
+      "id": 376,
+      "is_anomaly": false,
+      "rpm": 1533,
+      "score": 0.4449,
+      "torque": 37.4
+    },
+    {
+      "air_temp": 297.4,
+      "id": 378,
+      "is_anomaly": false,
+      "rpm": 1424,
+      "score": 0.4762,
+      "torque": 53.9
+    },
+    {
+      "air_temp": 297.5,
+      "id": 381,
+      "is_anomaly": true,
+      "rpm": 2564,
+      "score": 0.6366,
+      "torque": 12.8
+    },
+    {
+      "air_temp": 297.6,
+      "id": 387,
+      "is_anomaly": false,
+      "rpm": 1319,
+      "score": 0.4691,
+      "torque": 50.9
+    },
+    {
+      "air_temp": 297.6,
+      "id": 389,
+      "is_anomaly": false,
+      "rpm": 1455,
+      "score": 0.4319,
+      "torque": 48.2
+    },
+    {
+      "air_temp": 297.4,
+      "id": 399,
+      "is_anomaly": false,
+      "rpm": 1502,
+      "score": 0.4385,
+      "torque": 43.6
+    },
+    {
+      "air_temp": 297.3,
+      "id": 405,
+      "is_anomaly": false,
+      "rpm": 1297,
+      "score": 0.4902,
+      "torque": 45.9
+    },
+    {
+      "air_temp": 297.3,
+      "id": 406,
+      "is_anomaly": false,
+      "rpm": 1350,
+      "score": 0.5122,
+      "torque": 57.6
+    },
+    {
+      "air_temp": 297.4,
+      "id": 410,
+      "is_anomaly": false,
+      "rpm": 1459,
+      "score": 0.4513,
+      "torque": 41.3
+    },
+    {
+      "air_temp": 297.4,
+      "id": 418,
+      "is_anomaly": false,
+      "rpm": 1394,
+      "score": 0.4961,
+      "torque": 50.1
+    },
+    {
+      "air_temp": 297.4,
+      "id": 419,
+      "is_anomaly": true,
+      "rpm": 2151,
+      "score": 0.6208,
+      "torque": 17.7
+    },
+    {
+      "air_temp": 297.3,
+      "id": 421,
+      "is_anomaly": false,
+      "rpm": 1301,
+      "score": 0.513,
+      "torque": 39.6
+    },
+    {
+      "air_temp": 297.4,
+      "id": 427,
+      "is_anomaly": false,
+      "rpm": 1501,
+      "score": 0.4549,
+      "torque": 44.9
+    },
+    {
+      "air_temp": 297.5,
+      "id": 432,
+      "is_anomaly": false,
+      "rpm": 1446,
+      "score": 0.4386,
+      "torque": 41.9
+    },
+    {
+      "air_temp": 297.6,
+      "id": 434,
+      "is_anomaly": false,
+      "rpm": 1848,
+      "score": 0.5267,
+      "torque": 23.7
+    },
+    {
+      "air_temp": 297.4,
+      "id": 460,
+      "is_anomaly": false,
+      "rpm": 1476,
+      "score": 0.4287,
+      "torque": 42.3
+    },
+    {
+      "air_temp": 297.3,
+      "id": 471,
+      "is_anomaly": false,
+      "rpm": 1499,
+      "score": 0.4364,
+      "torque": 44.2
+    },
+    {
+      "air_temp": 297.4,
+      "id": 475,
+      "is_anomaly": false,
+      "rpm": 1478,
+      "score": 0.4473,
+      "torque": 49.8
+    },
+    {
+      "air_temp": 297.3,
+      "id": 483,
+      "is_anomaly": false,
+      "rpm": 1548,
+      "score": 0.4446,
+      "torque": 37.4
+    },
+    {
+      "air_temp": 297.4,
+      "id": 498,
+      "is_anomaly": false,
+      "rpm": 1505,
+      "score": 0.4707,
+      "torque": 39.2
+    },
+    {
+      "air_temp": 297.6,
+      "id": 505,
+      "is_anomaly": false,
+      "rpm": 1529,
+      "score": 0.4721,
+      "torque": 41.9
+    },
+    {
+      "air_temp": 297.6,
+      "id": 519,
+      "is_anomaly": false,
+      "rpm": 1924,
+      "score": 0.5492,
+      "torque": 20.6
+    },
+    {
+      "air_temp": 297.6,
+      "id": 521,
+      "is_anomaly": false,
+      "rpm": 1617,
+      "score": 0.4494,
+      "torque": 36.2
+    },
+    {
+      "air_temp": 297.5,
+      "id": 529,
+      "is_anomaly": false,
+      "rpm": 1553,
+      "score": 0.4474,
+      "torque": 42.4
+    },
+    {
+      "air_temp": 297.6,
+      "id": 531,
+      "is_anomaly": false,
+      "rpm": 1709,
+      "score": 0.4711,
+      "torque": 32.2
+    },
+    {
+      "air_temp": 297.4,
+      "id": 540,
+      "is_anomaly": false,
+      "rpm": 1775,
+      "score": 0.5036,
+      "torque": 25.8
+    },
+    {
+      "air_temp": 297.4,
+      "id": 542,
+      "is_anomaly": false,
+      "rpm": 1296,
+      "score": 0.501,
+      "torque": 52.3
+    },
+    {
+      "air_temp": 297.5,
+      "id": 543,
+      "is_anomaly": false,
+      "rpm": 1803,
+      "score": 0.5126,
+      "torque": 24.7
+    },
+    {
+      "air_temp": 297.6,
+      "id": 546,
+      "is_anomaly": false,
+      "rpm": 1958,
+      "score": 0.5417,
+      "torque": 22.1
+    },
+    {
+      "air_temp": 297.4,
+      "id": 553,
+      "is_anomaly": false,
+      "rpm": 1622,
+      "score": 0.4503,
+      "torque": 35
+    },
+    {
+      "air_temp": 297.4,
+      "id": 554,
+      "is_anomaly": false,
+      "rpm": 1564,
+      "score": 0.4414,
+      "torque": 36
+    },
+    {
+      "air_temp": 297.4,
+      "id": 556,
+      "is_anomaly": false,
+      "rpm": 1539,
+      "score": 0.4346,
+      "torque": 42.2
+    },
+    {
+      "air_temp": 297.5,
+      "id": 562,
+      "is_anomaly": false,
+      "rpm": 1678,
+      "score": 0.46,
+      "torque": 34.4
+    },
+    {
+      "air_temp": 297.8,
+      "id": 569,
+      "is_anomaly": false,
+      "rpm": 1935,
+      "score": 0.5431,
+      "torque": 22.1
+    },
+    {
+      "air_temp": 297.8,
+      "id": 573,
+      "is_anomaly": false,
+      "rpm": 1351,
+      "score": 0.4771,
+      "torque": 49
+    },
+    {
+      "air_temp": 297.9,
+      "id": 576,
+      "is_anomaly": false,
+      "rpm": 1410,
+      "score": 0.4875,
+      "torque": 55.4
+    },
+    {
+      "air_temp": 297.6,
+      "id": 586,
+      "is_anomaly": true,
+      "rpm": 2001,
+      "score": 0.5973,
+      "torque": 20.5
+    },
+    {
+      "air_temp": 297.6,
+      "id": 589,
+      "is_anomaly": false,
+      "rpm": 1628,
+      "score": 0.5298,
+      "torque": 33.4
+    },
+    {
+      "air_temp": 297.5,
+      "id": 592,
+      "is_anomaly": false,
+      "rpm": 1525,
+      "score": 0.5111,
+      "torque": 41.7
+    },
+    {
+      "air_temp": 297.5,
+      "id": 593,
+      "is_anomaly": false,
+      "rpm": 1668,
+      "score": 0.559,
+      "torque": 27.9
+    },
+    {
+      "air_temp": 297.6,
+      "id": 598,
+      "is_anomaly": false,
+      "rpm": 1428,
+      "score": 0.4601,
+      "torque": 46.6
+    },
+    {
+      "air_temp": 297.8,
+      "id": 601,
+      "is_anomaly": false,
+      "rpm": 1547,
+      "score": 0.4532,
+      "torque": 37.3
+    },
+    {
+      "air_temp": 298.2,
+      "id": 619,
+      "is_anomaly": false,
+      "rpm": 1433,
+      "score": 0.429,
+      "torque": 44.2
+    },
+    {
+      "air_temp": 298.3,
+      "id": 625,
+      "is_anomaly": false,
+      "rpm": 1509,
+      "score": 0.4304,
+      "torque": 37.6
+    },
+    {
+      "air_temp": 298.3,
+      "id": 633,
+      "is_anomaly": false,
+      "rpm": 1419,
+      "score": 0.4357,
+      "torque": 47.1
+    },
+    {
+      "air_temp": 298.2,
+      "id": 638,
+      "is_anomaly": false,
+      "rpm": 1585,
+      "score": 0.4269,
+      "torque": 37.4
+    },
+    {
+      "air_temp": 297.7,
+      "id": 648,
+      "is_anomaly": false,
+      "rpm": 1559,
+      "score": 0.4303,
+      "torque": 36.9
+    },
+    {
+      "air_temp": 297.7,
+      "id": 653,
+      "is_anomaly": false,
+      "rpm": 1391,
+      "score": 0.4415,
+      "torque": 44.5
+    },
+    {
+      "air_temp": 297.8,
+      "id": 654,
+      "is_anomaly": false,
+      "rpm": 2015,
+      "score": 0.5631,
+      "torque": 20.1
+    },
+    {
+      "air_temp": 297.7,
+      "id": 657,
+      "is_anomaly": false,
+      "rpm": 1732,
+      "score": 0.4794,
+      "torque": 28.1
+    },
+    {
+      "air_temp": 297.5,
+      "id": 664,
+      "is_anomaly": false,
+      "rpm": 1469,
+      "score": 0.4399,
+      "torque": 44
+    },
+    {
+      "air_temp": 297.9,
+      "id": 678,
+      "is_anomaly": false,
+      "rpm": 1478,
+      "score": 0.4605,
+      "torque": 39.7
+    },
+    {
+      "air_temp": 297.8,
+      "id": 680,
+      "is_anomaly": false,
+      "rpm": 1372,
+      "score": 0.463,
+      "torque": 47.3
+    },
+    {
+      "air_temp": 297.7,
+      "id": 682,
+      "is_anomaly": false,
+      "rpm": 1656,
+      "score": 0.471,
+      "torque": 33.2
+    },
+    {
+      "air_temp": 297.7,
+      "id": 685,
+      "is_anomaly": false,
+      "rpm": 1538,
+      "score": 0.4455,
+      "torque": 43.2
+    },
+    {
+      "air_temp": 297.7,
+      "id": 686,
+      "is_anomaly": false,
+      "rpm": 1636,
+      "score": 0.466,
+      "torque": 29.7
+    },
+    {
+      "air_temp": 297.6,
+      "id": 690,
+      "is_anomaly": false,
+      "rpm": 1354,
+      "score": 0.4937,
+      "torque": 55.6
+    },
+    {
+      "air_temp": 297.7,
+      "id": 705,
+      "is_anomaly": false,
+      "rpm": 1516,
+      "score": 0.4355,
+      "torque": 33.7
+    },
+    {
+      "air_temp": 297.8,
+      "id": 707,
+      "is_anomaly": false,
+      "rpm": 1434,
+      "score": 0.4227,
+      "torque": 43.3
+    },
+    {
+      "air_temp": 297.4,
+      "id": 717,
+      "is_anomaly": false,
+      "rpm": 1420,
+      "score": 0.4321,
+      "torque": 45.8
+    },
+    {
+      "air_temp": 297.4,
+      "id": 718,
+      "is_anomaly": false,
+      "rpm": 1545,
+      "score": 0.4356,
+      "torque": 36.9
+    },
+    {
+      "air_temp": 297.5,
+      "id": 722,
+      "is_anomaly": false,
+      "rpm": 1696,
+      "score": 0.458,
+      "torque": 30.9
+    },
+    {
+      "air_temp": 297.2,
+      "id": 733,
+      "is_anomaly": false,
+      "rpm": 1924,
+      "score": 0.5596,
+      "torque": 22.1
+    },
+    {
+      "air_temp": 297,
+      "id": 735,
+      "is_anomaly": false,
+      "rpm": 1305,
+      "score": 0.5184,
+      "torque": 54.6
+    },
+    {
+      "air_temp": 296.9,
+      "id": 736,
+      "is_anomaly": false,
+      "rpm": 1557,
+      "score": 0.4788,
+      "torque": 32.4
+    },
+    {
+      "air_temp": 296.7,
+      "id": 745,
+      "is_anomaly": false,
+      "rpm": 1450,
+      "score": 0.4927,
+      "torque": 40.9
+    },
+    {
+      "air_temp": 296.8,
+      "id": 748,
+      "is_anomaly": false,
+      "rpm": 1356,
+      "score": 0.5132,
+      "torque": 48.3
+    },
+    {
+      "air_temp": 296.9,
+      "id": 755,
+      "is_anomaly": false,
+      "rpm": 1483,
+      "score": 0.5213,
+      "torque": 44.3
+    },
+    {
+      "air_temp": 296.9,
+      "id": 769,
+      "is_anomaly": false,
+      "rpm": 1713,
+      "score": 0.5347,
+      "torque": 29.3
+    },
+    {
+      "air_temp": 296.8,
+      "id": 774,
+      "is_anomaly": false,
+      "rpm": 1510,
+      "score": 0.4953,
+      "torque": 39.4
+    },
+    {
+      "air_temp": 296.8,
+      "id": 780,
+      "is_anomaly": false,
+      "rpm": 1666,
+      "score": 0.5187,
+      "torque": 29.8
+    },
+    {
+      "air_temp": 296.9,
+      "id": 788,
+      "is_anomaly": false,
+      "rpm": 1435,
+      "score": 0.4721,
+      "torque": 45.3
+    },
+    {
+      "air_temp": 296.9,
+      "id": 789,
+      "is_anomaly": false,
+      "rpm": 1440,
+      "score": 0.4723,
+      "torque": 46.3
+    },
+    {
+      "air_temp": 296.9,
+      "id": 790,
+      "is_anomaly": false,
+      "rpm": 1641,
+      "score": 0.4951,
+      "torque": 33.3
+    },
+    {
+      "air_temp": 296.9,
+      "id": 795,
+      "is_anomaly": false,
+      "rpm": 1547,
+      "score": 0.4866,
+      "torque": 32.6
+    },
+    {
+      "air_temp": 296.8,
+      "id": 798,
+      "is_anomaly": false,
+      "rpm": 1565,
+      "score": 0.4901,
+      "torque": 40.1
+    },
+    {
+      "air_temp": 296.9,
+      "id": 804,
+      "is_anomaly": false,
+      "rpm": 1549,
+      "score": 0.4736,
+      "torque": 37.8
+    },
+    {
+      "air_temp": 296.9,
+      "id": 811,
+      "is_anomaly": false,
+      "rpm": 1550,
+      "score": 0.4885,
+      "torque": 39.7
+    },
+    {
+      "air_temp": 296.8,
+      "id": 813,
+      "is_anomaly": false,
+      "rpm": 1338,
+      "score": 0.5171,
+      "torque": 44.4
+    },
+    {
+      "air_temp": 296.6,
+      "id": 824,
+      "is_anomaly": false,
+      "rpm": 1482,
+      "score": 0.5148,
+      "torque": 39.9
+    },
+    {
+      "air_temp": 296.6,
+      "id": 826,
+      "is_anomaly": false,
+      "rpm": 1474,
+      "score": 0.5279,
+      "torque": 40
+    },
+    {
+      "air_temp": 296.6,
+      "id": 834,
+      "is_anomaly": false,
+      "rpm": 1616,
+      "score": 0.5523,
+      "torque": 28
+    },
+    {
+      "air_temp": 296.6,
+      "id": 841,
+      "is_anomaly": false,
+      "rpm": 1582,
+      "score": 0.534,
+      "torque": 37.9
+    },
+    {
+      "air_temp": 296.6,
+      "id": 842,
+      "is_anomaly": false,
+      "rpm": 1439,
+      "score": 0.5283,
+      "torque": 45.5
+    },
+    {
+      "air_temp": 296.6,
+      "id": 843,
+      "is_anomaly": false,
+      "rpm": 1566,
+      "score": 0.5304,
+      "torque": 35
+    },
+    {
+      "air_temp": 296.6,
+      "id": 844,
+      "is_anomaly": false,
+      "rpm": 1485,
+      "score": 0.5307,
+      "torque": 42.7
+    },
+    {
+      "air_temp": 296.5,
+      "id": 845,
+      "is_anomaly": false,
+      "rpm": 1566,
+      "score": 0.5425,
+      "torque": 35.1
+    },
+    {
+      "air_temp": 296.4,
+      "id": 847,
+      "is_anomaly": false,
+      "rpm": 1416,
+      "score": 0.5689,
+      "torque": 50
+    },
+    {
+      "air_temp": 296.3,
+      "id": 851,
+      "is_anomaly": false,
+      "rpm": 1567,
+      "score": 0.5742,
+      "torque": 31.4
+    },
+    {
+      "air_temp": 296.3,
+      "id": 853,
+      "is_anomaly": false,
+      "rpm": 1368,
+      "score": 0.5818,
+      "torque": 49.5
+    },
+    {
+      "air_temp": 295.9,
+      "id": 867,
+      "is_anomaly": true,
+      "rpm": 1678,
+      "score": 0.6154,
+      "torque": 26.7
+    },
+    {
+      "air_temp": 295.8,
+      "id": 871,
+      "is_anomaly": true,
+      "rpm": 1325,
+      "score": 0.6258,
+      "torque": 56.2
+    },
+    {
+      "air_temp": 295.8,
+      "id": 872,
+      "is_anomaly": true,
+      "rpm": 1339,
+      "score": 0.618,
+      "torque": 53.2
+    },
+    {
+      "air_temp": 295.9,
+      "id": 874,
+      "is_anomaly": true,
+      "rpm": 1892,
+      "score": 0.6447,
+      "torque": 21.7
+    },
+    {
+      "air_temp": 295.9,
+      "id": 875,
+      "is_anomaly": true,
+      "rpm": 1575,
+      "score": 0.5991,
+      "torque": 28.5
+    },
+    {
+      "air_temp": 295.7,
+      "id": 882,
+      "is_anomaly": true,
+      "rpm": 1464,
+      "score": 0.5915,
+      "torque": 46.2
+    },
+    {
+      "air_temp": 295.8,
+      "id": 885,
+      "is_anomaly": true,
+      "rpm": 1356,
+      "score": 0.5958,
+      "torque": 48
+    },
+    {
+      "air_temp": 295.6,
+      "id": 898,
+      "is_anomaly": true,
+      "rpm": 1612,
+      "score": 0.6055,
+      "torque": 31.2
+    },
+    {
+      "air_temp": 295.6,
+      "id": 900,
+      "is_anomaly": true,
+      "rpm": 1329,
+      "score": 0.636,
+      "torque": 55.3
+    },
+    {
+      "air_temp": 295.5,
+      "id": 914,
+      "is_anomaly": true,
+      "rpm": 1621,
+      "score": 0.6187,
+      "torque": 29.5
+    },
+    {
+      "air_temp": 295.4,
+      "id": 915,
+      "is_anomaly": true,
+      "rpm": 1518,
+      "score": 0.6096,
+      "torque": 40.6
+    },
+    {
+      "air_temp": 295.3,
+      "id": 917,
+      "is_anomaly": true,
+      "rpm": 1589,
+      "score": 0.6126,
+      "torque": 36.2
+    },
+    {
+      "air_temp": 295.5,
+      "id": 922,
+      "is_anomaly": true,
+      "rpm": 1593,
+      "score": 0.6148,
+      "torque": 37.2
+    },
+    {
+      "air_temp": 295.5,
+      "id": 925,
+      "is_anomaly": true,
+      "rpm": 1800,
+      "score": 0.65,
+      "torque": 27.6
+    },
+    {
+      "air_temp": 295.6,
+      "id": 927,
+      "is_anomaly": true,
+      "rpm": 1372,
+      "score": 0.6511,
+      "torque": 55.6
+    },
+    {
+      "air_temp": 295.5,
+      "id": 940,
+      "is_anomaly": true,
+      "rpm": 1488,
+      "score": 0.606,
+      "torque": 40.7
+    },
+    {
+      "air_temp": 295.6,
+      "id": 941,
+      "is_anomaly": true,
+      "rpm": 1443,
+      "score": 0.6106,
+      "torque": 48.9
+    },
+    {
+      "air_temp": 295.6,
+      "id": 942,
+      "is_anomaly": true,
+      "rpm": 1650,
+      "score": 0.6186,
+      "torque": 28.2
+    },
+    {
+      "air_temp": 295.6,
+      "id": 944,
+      "is_anomaly": true,
+      "rpm": 1477,
+      "score": 0.6018,
+      "torque": 45
+    },
+    {
+      "air_temp": 295.7,
+      "id": 946,
+      "is_anomaly": true,
+      "rpm": 1347,
+      "score": 0.6149,
+      "torque": 50.4
+    },
+    {
+      "air_temp": 295.6,
+      "id": 948,
+      "is_anomaly": true,
+      "rpm": 1428,
+      "score": 0.604,
+      "torque": 44.5
+    },
+    {
+      "air_temp": 295.6,
+      "id": 952,
+      "is_anomaly": true,
+      "rpm": 1509,
+      "score": 0.5954,
+      "torque": 35.8
+    },
+    {
+      "air_temp": 295.6,
+      "id": 957,
+      "is_anomaly": true,
+      "rpm": 1632,
+      "score": 0.6017,
+      "torque": 32.2
+    },
+    {
+      "air_temp": 295.8,
+      "id": 960,
+      "is_anomaly": false,
+      "rpm": 1505,
+      "score": 0.5826,
+      "torque": 35.2
+    },
+    {
+      "air_temp": 295.8,
+      "id": 963,
+      "is_anomaly": false,
+      "rpm": 1480,
+      "score": 0.5807,
+      "torque": 43.2
+    },
+    {
+      "air_temp": 295.8,
+      "id": 967,
+      "is_anomaly": true,
+      "rpm": 1641,
+      "score": 0.5875,
+      "torque": 32.2
+    },
+    {
+      "air_temp": 295.9,
+      "id": 974,
+      "is_anomaly": true,
+      "rpm": 1679,
+      "score": 0.5971,
+      "torque": 30.4
+    },
+    {
+      "air_temp": 296,
+      "id": 975,
+      "is_anomaly": false,
+      "rpm": 1511,
+      "score": 0.5774,
+      "torque": 35.2
+    },
+    {
+      "air_temp": 296,
+      "id": 977,
+      "is_anomaly": true,
+      "rpm": 1392,
+      "score": 0.5892,
+      "torque": 51.3
+    },
+    {
+      "air_temp": 296,
+      "id": 978,
+      "is_anomaly": true,
+      "rpm": 1917,
+      "score": 0.6404,
+      "torque": 21
+    },
+    {
+      "air_temp": 296.2,
+      "id": 979,
+      "is_anomaly": false,
+      "rpm": 1526,
+      "score": 0.5579,
+      "torque": 42.3
+    },
+    {
+      "air_temp": 296.2,
+      "id": 980,
+      "is_anomaly": false,
+      "rpm": 1389,
+      "score": 0.582,
+      "torque": 53.3
+    },
+    {
+      "air_temp": 296.2,
+      "id": 983,
+      "is_anomaly": false,
+      "rpm": 1516,
+      "score": 0.5594,
+      "torque": 39.1
+    },
+    {
+      "air_temp": 296.3,
+      "id": 985,
+      "is_anomaly": false,
+      "rpm": 1419,
+      "score": 0.5532,
+      "torque": 48.6
+    },
+    {
+      "air_temp": 296.4,
+      "id": 987,
+      "is_anomaly": false,
+      "rpm": 1638,
+      "score": 0.5593,
+      "torque": 32.5
+    },
+    {
+      "air_temp": 296.2,
+      "id": 990,
+      "is_anomaly": true,
+      "rpm": 2119,
+      "score": 0.6649,
+      "torque": 18.3
+    },
+    {
+      "air_temp": 296.1,
+      "id": 992,
+      "is_anomaly": false,
+      "rpm": 1523,
+      "score": 0.5607,
+      "torque": 42
+    },
+    {
+      "air_temp": 296.3,
+      "id": 998,
+      "is_anomaly": false,
+      "rpm": 1446,
+      "score": 0.5425,
+      "torque": 45.9
+    }
+  ],
+  "skipped": 0,
+  "total": 36
+}
